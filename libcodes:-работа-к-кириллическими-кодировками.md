@@ -3,7 +3,7 @@
 ***
 
 Функции:
-* работа с utf8-строками: <utf8cbchar(), utf8detect() и utf8strlen()>;
+* работа с utf8-строками: utf8cbchar(), utf8detect() и utf8strlen();
 * кодирование utf-16 в utf-8: utf8encode();
 * обратное декодирование utf-8 в utf-16: utf8decode();
 * преобразование строк разных кодовых страниц в верхний и нижний регистр (попало случайно): strtolower() и strtoupper();
