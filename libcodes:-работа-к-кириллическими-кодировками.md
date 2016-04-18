@@ -13,4 +13,4 @@
 
 ***
 
-[Полная версия](http://www.keva.ru/?cat=codes-help)
+[Help: codes - кодировки кириллицы](http://www.keva.ru/?cat=codes-help)
